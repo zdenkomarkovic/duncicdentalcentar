@@ -17,6 +17,7 @@ import {
   WORKING_HOURS,
 } from "@/lib/constants";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { ContactForm } from "@/components/forms/ContactForm";
 
 export const metadata: Metadata = {
   title: "Kontakt",
@@ -70,75 +71,91 @@ export default function KontaktPage() {
           <p className="mb-3 text-xs font-medium uppercase tracking-[0.3em] text-copper">Kontakt</p>
           <h1 className="font-serif text-5xl md:text-6xl">Zakažite pregled</h1>
           <p className="mx-auto mt-4 max-w-xl text-muted">
-            Pregledi kod {DOCTOR_NAME} organizuju se prema prethodno zakazanim terminima. Po dogovoru su
-            mogući i termini van zvaničnog radnog vremena.
+            Pregledi kod {DOCTOR_NAME} organizuju se prema prethodno zakazanim terminima. Po
+            dogovoru su mogući i termini van zvaničnog radnog vremena.
           </p>
         </div>
       </section>
 
-      <section className="mx-auto grid max-w-6xl gap-8 px-5 pb-16 lg:grid-cols-2">
-        <div className="rounded-3xl border border-copper/15 bg-white/80 p-8">
-          <Row label="Adresa">
-            <address className="not-italic">
-              {ADDRESS.street}
-              <br />
-              {ADDRESS.postalCode} {ADDRESS.city}
-            </address>
-          </Row>
-          <Row label="Telefon / WhatsApp">
-            <a href={`tel:${PHONE_TEL}`} className="text-copper hover:text-copper-dark">
-              {PHONE_DISPLAY}
-            </a>
-          </Row>
-          <Row label="E-mail">
-            <a href={`mailto:${EMAIL}`} className="break-all text-copper hover:text-copper-dark">
-              {EMAIL}
-            </a>
-          </Row>
-          <Row label="Radno vreme">
-            <ul>
-              {WORKING_HOURS.map((h) => (
-                <li key={h.day} className="flex justify-between gap-4">
-                  <span>{h.day}</span>
-                  <span className="font-medium">{h.time}</span>
-                </li>
-              ))}
-            </ul>
-            <p className="mt-2 text-sm text-muted">Termini van radnog vremena – po dogovoru.</p>
-          </Row>
+      <section className="mx-auto grid max-w-6xl gap-8 px-5 pb-16 lg:grid-cols-2 lg:items-start">
+        <div className="flex flex-col gap-8">
+          <div className="rounded-3xl border border-copper/15 bg-white/80 p-8">
+            <Row label="Adresa">
+              <address className="not-italic">
+                {ADDRESS.street}
+                <br />
+                {ADDRESS.postalCode} {ADDRESS.city}
+              </address>
+            </Row>
+            <Row label="Telefon / WhatsApp">
+              <a href={`tel:${PHONE_TEL}`} className="text-copper hover:text-copper-dark">
+                {PHONE_DISPLAY}
+              </a>
+            </Row>
+            <Row label="E-mail">
+              <a href={`mailto:${EMAIL}`} className="break-all text-copper hover:text-copper-dark">
+                {EMAIL}
+              </a>
+            </Row>
+            <Row label="Radno vreme">
+              <ul>
+                {WORKING_HOURS.map((h) => (
+                  <li key={h.day} className="flex justify-between gap-4">
+                    <span>{h.day}</span>
+                    <span className="font-medium">{h.time}</span>
+                  </li>
+                ))}
+              </ul>
+              <p className="mt-2 text-sm text-muted">Termini van radnog vremena – po dogovoru.</p>
+            </Row>
 
-          <div className="mt-6 flex flex-wrap gap-3">
-            <a href={`tel:${PHONE_TEL}`} className={btnPrimary}>
-              Pozovi
-            </a>
-            <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className={btnGhost}>
-              WhatsApp
-            </a>
-            <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer" className={btnGhost}>
-              Instagram
-            </a>
+            <div className="mt-6 flex flex-wrap gap-3">
+              <a href={`tel:${PHONE_TEL}`} className={btnPrimary}>
+                Pozovi
+              </a>
+              <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className={btnGhost}>
+                WhatsApp
+              </a>
+              <a
+                href={INSTAGRAM_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={btnGhost}
+              >
+                Instagram
+              </a>
+            </div>
+          </div>
+
+          <div className="flex flex-col gap-4">
+            <div className="min-h-[360px] flex-1 overflow-hidden rounded-3xl border border-copper/15 shadow-sm">
+              <iframe
+                title={`Mapa – ${SITE_NAME}`}
+                src={MAPS_EMBED_URL}
+                className="h-full min-h-[360px] w-full"
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                allowFullScreen
+              />
+            </div>
+            <div className="flex flex-wrap gap-3">
+              <a
+                href={MAPS_DIRECTIONS_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={btnPrimary}
+              >
+                Uputstvo za dolazak
+              </a>
+              <a href={GOOGLE_URL} target="_blank" rel="noopener noreferrer" className={btnGhost}>
+                Google profil i recenzije
+              </a>
+            </div>
           </div>
         </div>
 
-        <div className="flex flex-col gap-4">
-          <div className="min-h-[360px] flex-1 overflow-hidden rounded-3xl border border-copper/15 shadow-sm">
-            <iframe
-              title={`Mapa – ${SITE_NAME}`}
-              src={MAPS_EMBED_URL}
-              className="h-full min-h-[360px] w-full"
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-              allowFullScreen
-            />
-          </div>
-          <div className="flex flex-wrap gap-3">
-            <a href={MAPS_DIRECTIONS_URL} target="_blank" rel="noopener noreferrer" className={btnPrimary}>
-              Uputstvo za dolazak
-            </a>
-            <a href={GOOGLE_URL} target="_blank" rel="noopener noreferrer" className={btnGhost}>
-              Google profil i recenzije
-            </a>
-          </div>
+        <div className="lg:sticky lg:top-24">
+          <ContactForm />
         </div>
       </section>
     </main>

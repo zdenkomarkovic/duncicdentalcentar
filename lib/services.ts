@@ -142,17 +142,6 @@ export const SERVICES: Service[] = [
     ],
   },
   {
-    id: "dijagnostika",
-    title: "Radiologija i dijagnostika",
-    items: [
-      "Ortopan (panoramski snimak)",
-      "3D CBCT snimanje",
-      "Dijagnostika oboljenja zuba i vilica",
-      "Digitalna analiza osmeha",
-      "Planiranje implantoloških i protetskih terapija",
-    ],
-  },
-  {
     id: "hitna",
     title: "Hitna stomatološka pomoć",
     urgent: true,
