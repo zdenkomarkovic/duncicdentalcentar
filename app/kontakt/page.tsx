@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import {
   ADDRESS,
   ADDRESS_LINE,
+  DOCTOR_NAME,
   EMAIL,
   GOOGLE_URL,
   INSTAGRAM_URL,
@@ -25,7 +26,7 @@ export const metadata: Metadata = {
 };
 
 const btnPrimary =
-  "inline-flex items-center justify-center rounded-full bg-copper px-6 py-3 font-medium text-white transition hover:bg-copper-dark";
+  "inline-flex items-center justify-center btn-gold rounded-full px-6 py-3 font-medium";
 const btnGhost =
   "inline-flex items-center justify-center rounded-full border border-copper px-6 py-3 font-medium text-copper transition hover:bg-copper hover:text-white";
 
@@ -69,8 +70,8 @@ export default function KontaktPage() {
           <p className="mb-3 text-xs font-medium uppercase tracking-[0.3em] text-copper">Kontakt</p>
           <h1 className="font-serif text-5xl md:text-6xl">Zakažite pregled</h1>
           <p className="mx-auto mt-4 max-w-xl text-muted">
-            Rad sa pacijentima organizuje se prema prethodno zakazanim terminima. Po dogovoru su mogući i
-            termini van zvaničnog radnog vremena.
+            Pregledi kod {DOCTOR_NAME} organizuju se prema prethodno zakazanim terminima. Po dogovoru su
+            mogući i termini van zvaničnog radnog vremena.
           </p>
         </div>
       </section>

@@ -194,7 +194,7 @@ export function Protetika() {
               <div className="mt-8 flex flex-wrap gap-3">
                 <a
                   href={`tel:${PHONE_TEL}`}
-                  className="inline-flex items-center justify-center rounded-full bg-copper px-6 py-3 font-medium text-white transition hover:bg-copper-dark"
+                  className="inline-flex items-center justify-center btn-gold rounded-full px-6 py-3 font-medium"
                 >
                   Zakažite konsultaciju · {PHONE_DISPLAY}
                 </a>

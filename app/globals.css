@@ -38,3 +38,16 @@ details > summary::-webkit-details-marker {
 details[open] .chevron {
   transform: rotate(180deg);
 }
+
+/* Primarno dugme: zlatno-šampanj gradijent */
+.btn-gold {
+  background-image: linear-gradient(135deg, #d6a877 0%, #f2d6b3 50%, #c99460 100%);
+  color: #3b2a20;
+  box-shadow: 0 10px 24px -14px rgba(154, 98, 56, 0.55);
+  transition: filter 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+.btn-gold:hover {
+  filter: brightness(1.05) saturate(1.05);
+  transform: translateY(-1px);
+  box-shadow: 0 14px 28px -14px rgba(154, 98, 56, 0.7);
+}

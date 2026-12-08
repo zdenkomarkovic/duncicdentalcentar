@@ -6,6 +6,7 @@ import { useState } from "react";
 import { PHONE_DISPLAY, PHONE_TEL } from "@/lib/constants";
 
 const LINKS = [
+  { href: "/", label: "Početna" },
   { href: "/#o-nama", label: "O nama" },
   { href: "/#usluge", label: "Usluge" },
   { href: "/#rezultati", label: "Rezultati" },
@@ -41,7 +42,7 @@ export function Header() {
           ))}
           <a
             href={`tel:${PHONE_TEL}`}
-            className="rounded-full bg-copper px-4 py-2 font-medium text-white transition hover:bg-copper-dark"
+            className="btn-gold rounded-full px-4 py-2 font-medium"
           >
             {PHONE_DISPLAY}
           </a>
@@ -69,7 +70,7 @@ export function Header() {
           ))}
           <a
             href={`tel:${PHONE_TEL}`}
-            className="mt-2 block rounded-full bg-copper px-4 py-3 text-center font-medium text-white"
+            className="mt-2 block btn-gold rounded-full px-4 py-3 text-center font-medium"
           >
             Pozovite: {PHONE_DISPLAY}
           </a>

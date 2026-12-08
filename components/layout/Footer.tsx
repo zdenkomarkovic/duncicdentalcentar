@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import {
   ADDRESS_LINE,
+  DOCTOR_NAME,
   EMAIL,
   INSTAGRAM_URL,
   MAPS_PROFILE_URL,
@@ -13,6 +14,7 @@ import {
 } from "@/lib/constants";
 
 const NAV = [
+  { href: "/", label: "Početna" },
   { href: "/#o-nama", label: "O nama" },
   { href: "/#usluge", label: "Usluge" },
   { href: "/#rezultati", label: "Rezultati" },
@@ -43,6 +45,8 @@ export function Footer() {
           </Link>
           <p className="mt-4 leading-relaxed">
             Savremeni stomatološki centar posvećen zdravlju, estetici i lepom osmehu.
+            <br />
+            <span className="text-ink">{DOCTOR_NAME}</span>
           </p>
         </div>
 

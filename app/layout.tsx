@@ -30,6 +30,7 @@ export const metadata: Metadata = {
     "stomatolog",
     "stomatološka ordinacija",
     "Dunčić Dental Centar",
+    "Dr Aleksandra Dunčić",
     "implantologija",
     "estetska stomatologija",
     "ortodoncija",

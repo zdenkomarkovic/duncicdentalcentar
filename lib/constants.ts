@@ -9,6 +9,8 @@ export const SITE_NAME =
 export const SITE_DESCRIPTION =
   "Dunčić Dental Centar – savremeni stomatološki centar: preventiva, estetika, endodoncija, implantologija, protetika, ortodoncija i dečija stomatologija. Sopstvena zubotehnička laboratorija već 25 godina.";
 
+export const DOCTOR_NAME = "Dr Aleksandra Dunčić";
+
 export const PHONE_DISPLAY = "060 333 1504";
 export const PHONE_TEL = "+381603331504";
 export const WHATSAPP_URL = "https://wa.me/381603331504";

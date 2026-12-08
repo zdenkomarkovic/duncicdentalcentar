@@ -4,6 +4,7 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import {
   ADDRESS,
   ADDRESS_LINE,
+  DOCTOR_NAME,
   GOOGLE_URL,
   MAPS_PROFILE_URL,
   INSTAGRAM_URL,
@@ -19,7 +20,7 @@ import { REVIEWS } from "@/lib/reviews";
 import { SERVICES } from "@/lib/services";
 
 const btnPrimary =
-  "inline-flex items-center justify-center rounded-full bg-copper px-7 py-3 font-medium text-white transition hover:bg-copper-dark";
+  "inline-flex items-center justify-center btn-gold rounded-full px-7 py-3 font-medium";
 const btnGhost =
   "inline-flex items-center justify-center rounded-full border border-copper px-7 py-3 font-medium text-copper transition hover:bg-copper hover:text-white";
 
@@ -46,6 +47,11 @@ export default function HomePage() {
           image: `${SITE_URL}/og-image.png`,
           logo: `${SITE_URL}/icon.png`,
           sameAs: [INSTAGRAM_URL, GOOGLE_URL],
+          employee: {
+            "@type": "Person",
+            name: DOCTOR_NAME,
+            jobTitle: "Doktor stomatologije",
+          },
           hasMap: MAPS_PROFILE_URL,
           address: {
             "@type": "PostalAddress",
@@ -106,6 +112,10 @@ export default function HomePage() {
               sizes="(min-width: 768px) 45vw, 100vw"
               className="object-cover object-[62%_center]"
             />
+            <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-ink/80 to-transparent px-5 pb-5 pt-14 text-cream">
+              <p className="font-serif text-2xl leading-tight">{DOCTOR_NAME}</p>
+              <p className="text-sm text-cream/80">Doktor stomatologije</p>
+            </div>
           </div>
         </div>
       </section>
@@ -135,6 +145,10 @@ export default function HomePage() {
               Posvećeni smo individualnom pristupu svakom pacijentu, profesionalnosti i savremenim
               metodama rada. Naš cilj je da vam pružimo kvalitetnu stomatološku negu, osećaj sigurnosti
               i osmeh kojim ćete biti zadovoljni.
+            </p>
+            <p className="mt-4 rounded-2xl border-l-4 border-copper bg-sand/60 px-5 py-4 leading-relaxed text-ink/85">
+              Za vaš osmeh brine <strong className="font-semibold">{DOCTOR_NAME}</strong>, doktor stomatologije, uz tim
+              koji deli isti pristup – pažnju prema svakom pacijentu.
             </p>
             <dl className="mt-8 grid grid-cols-3 gap-4 text-center">
               {[
