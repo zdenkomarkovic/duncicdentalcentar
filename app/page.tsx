@@ -73,22 +73,22 @@ export default function HomePage() {
 
       {/* Hero */}
       <section className="bg-gradient-to-b from-sand/60 to-cream">
-        <div className="mx-auto grid max-w-6xl items-center gap-10 px-5 py-16 md:grid-cols-2 md:py-24">
+        <div className="mx-auto grid max-w-6xl items-center gap-6 px-5 py-6 md:grid-cols-2 md:gap-10 md:py-24">
           <div>
-            <p className="mb-4 text-xs font-medium uppercase tracking-[0.3em] text-copper">
+            <p className="mb-2 text-[11px] font-medium uppercase tracking-[0.25em] text-copper md:mb-4 md:text-xs md:tracking-[0.3em]">
               Savremeni stomatološki centar
             </p>
-            <h1 className="font-serif text-5xl leading-[1.05] text-ink md:text-7xl">
+            <h1 className="font-serif text-4xl leading-[1.05] text-ink md:text-7xl">
               Dunčić Dental Centar
-              <span className="mt-3 block text-3xl leading-tight text-copper md:text-4xl">
+              <span className="mt-2 block text-xl leading-tight text-copper md:mt-3 md:text-4xl">
                 Zdrav i lep osmeh, individualno za vas
               </span>
             </h1>
-            <p className="mt-5 max-w-lg text-lg leading-relaxed text-muted">
+            <p className="mt-3 max-w-lg text-sm leading-relaxed text-muted md:mt-5 md:text-lg">
               Dunčić Dental Centar pruža širok spektar stomatoloških usluga – od prevencije i
               dečije stomatologije do implantologije i estetske rekonstrukcije osmeha.
             </p>
-            <div className="mt-8 flex flex-wrap gap-3">
+            <div className="mt-4 flex flex-wrap gap-3 md:mt-8">
               <a href={`tel:${PHONE_TEL}`} className={btnPrimary}>
                 Zakažite termin
               </a>
@@ -241,26 +241,6 @@ export default function HomePage() {
               Sve recenzije na Google-u
             </a>
           </div>
-        </div>
-      </section>
-
-      {/* Laboratorija */}
-      <section id="laboratorija" className="relative overflow-hidden bg-ink py-24 text-cream">
-        <Image
-          src="/usluge/laboratorija.jpeg"
-          alt=""
-          fill
-          sizes="100vw"
-          className="object-cover opacity-25"
-        />
-        <div className="relative mx-auto max-w-4xl px-5 text-center">
-          <p className="mb-2 text-xs font-medium uppercase tracking-[0.3em] text-copper">Zubotehnička laboratorija</p>
-          <h2 className="font-serif text-4xl md:text-5xl">25 godina iskustva u izradi zubnih nadoknada</h2>
-          <p className="mx-auto mt-5 max-w-2xl leading-relaxed text-cream/75">
-            Imamo sopstvenu zubotehničku laboratoriju, što znači da su doktor i zubni tehničar u stalnom
-            kontaktu – krunice, mostovi, fasete i proteze prilagođavaju se baš vama, uz individualan
-            pristup i preciznu kontrolu kvaliteta.
-          </p>
         </div>
       </section>
 

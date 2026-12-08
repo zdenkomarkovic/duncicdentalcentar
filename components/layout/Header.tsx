@@ -9,7 +9,7 @@ const LINKS = [
   { href: "/#o-nama", label: "O nama" },
   { href: "/#usluge", label: "Usluge" },
   { href: "/#rezultati", label: "Rezultati" },
-  { href: "/#laboratorija", label: "Laboratorija" },
+  { href: "/#protetika", label: "Protetika" },
   { href: "/kontakt", label: "Kontakt" },
 ];
 
