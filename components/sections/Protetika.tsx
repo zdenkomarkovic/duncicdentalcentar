@@ -304,7 +304,7 @@ export function Protetika() {
 
                 {/* vinir – tanak sloj preko cele prednje strane krunice, prati ivicu zuba */}
                 <path
-                  d="M154.8 101.4 C153.2 116 151.6 128 150 140 C147 180 148 215 154 250 L170 255"
+                  d="M152.8 121 C152 127 151 133 150 140 C147 180 148 215 154 250 L170 255"
                   transform="translate(-2 0)"
                   fill="none"
                   stroke="url(#veneer)"
