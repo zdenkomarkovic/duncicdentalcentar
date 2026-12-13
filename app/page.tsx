@@ -12,6 +12,7 @@ import {
   SITE_URL,
 } from "@/lib/constants";
 import { Hero } from "@/components/sections/Hero";
+import { Reveal } from "@/components/ui/Reveal";
 import { ONama } from "@/components/sections/ONama";
 import { Usluge } from "@/components/sections/Usluge";
 import { Viniri } from "@/components/sections/Viniri";
@@ -66,17 +67,29 @@ export default function HomePage() {
 
       <Hero />
 
-      <ONama />
+      <Reveal cut="uspravno">
+        <ONama />
+      </Reveal>
 
-      <Usluge />
+      <Reveal cut="vodoravno">
+        <Usluge />
+      </Reveal>
 
-      <Viniri />
+      <Reveal cut="uspravno">
+        <Viniri />
+      </Reveal>
 
-      <Protetika />
+      <Reveal cut="vodoravno">
+        <Protetika />
+      </Reveal>
 
-      <Recenzije />
+      <Reveal cut="uspravno">
+        <Recenzije />
+      </Reveal>
 
-      <Kontakt />
+      <Reveal cut="vodoravno">
+        <Kontakt />
+      </Reveal>
     </main>
   );
 }
