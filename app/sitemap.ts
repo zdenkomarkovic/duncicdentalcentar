@@ -10,12 +10,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "yearly",
       priority: 1,
     },
-    {
-      url: `${SITE_URL}/kontakt`,
-      lastModified: new Date(),
-      changeFrequency: "yearly",
-      priority: 0.8,
-    },
     // Primer za dinamicke stranice (blog, proizvodi):
     // ...posts.map((post) => ({
     //   url: `${SITE_URL}/blog/${post.slug}`,

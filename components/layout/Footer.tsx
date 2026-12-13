@@ -1,17 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import {
-  ADDRESS_LINE,
-  DOCTOR_NAME,
-  EMAIL,
-  INSTAGRAM_URL,
-  MAPS_PROFILE_URL,
-  PHONE_DISPLAY,
-  PHONE_TEL,
-  SITE_NAME,
-  WHATSAPP_URL,
-  WORKING_HOURS,
-} from "@/lib/constants";
+import { INSTAGRAM_URL, SITE_NAME, WHATSAPP_URL } from "@/lib/constants";
 
 const NAV = [
   { href: "/", label: "Početna" },
@@ -19,106 +8,68 @@ const NAV = [
   { href: "/#usluge", label: "Usluge" },
   { href: "/#rezultati", label: "Rezultati" },
   { href: "/#protetika", label: "Protetika" },
-  { href: "/kontakt", label: "Kontakt" },
+  { href: "/#kontakt", label: "Kontakt" },
 ];
 
-const link = "transition hover:text-copper";
+const SOCIAL = [
+  {
+    href: INSTAGRAM_URL,
+    label: "Instagram",
+    d: "M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4zM12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM17.500 6.500h.01",
+  },
+  {
+    href: WHATSAPP_URL,
+    label: "WhatsApp",
+    d: "M3 21l1.65-4.9A9 9 0 1 1 8 19.4L3 21zM9 10c0 3 2.500 5 5 5l1.200-1.200-1.700-1-.8.700c-1-.4-1.800-1.200-2.200-2.200l.7-.8-1-1.700L9 10z",
+  },
+];
 
 export function Footer() {
   return (
-    <footer className="border-t border-copper/15 bg-sand/50 text-sm text-muted">
-      <div className="mx-auto grid max-w-6xl gap-10 px-5 py-14 md:grid-cols-4">
-        <div>
-          <Link href="/" className="flex items-center gap-3" aria-label={`${SITE_NAME} – početna`}>
-            <Image
-              src="/logo.jpeg"
-              alt={SITE_NAME}
-              width={112}
-              height={112}
-              className="h-28 w-28 rounded-full object-cover ring-1 ring-copper/30"
-            />
-            <span className="font-serif text-xl leading-tight text-ink">
-              Dunčić
-              <br />
-              <span className="text-copper">Dental Centar</span>
+    <footer className="bg-forest-dark text-sm text-cream">
+      <div className="mx-auto w-full max-w-[100rem] px-5 lg:px-[min(3.9vw,3.75rem)] pb-24 pt-10 md:pb-6">
+        <div className="flex flex-col items-center gap-7 text-center lg:flex-row lg:text-left">
+          <Link href="/" className="flex shrink-0 items-center gap-4" aria-label={`${SITE_NAME} – početna`}>
+            <Image src="/logo.jpeg" alt={SITE_NAME} width={80} height={80} className="h-20 w-20 rounded-full object-cover ring-1 ring-[#d6a877]/60" />
+            <span className="font-serif uppercase leading-none">
+              <span className="block text-4xl font-semibold tracking-wider">Dunčić</span>
+              <span className="mt-1 block text-sm tracking-[0.3em]">Dental Centar</span>
             </span>
           </Link>
-          <p className="mt-4 leading-relaxed">
-            Savremeni stomatološki centar posvećen zdravlju, estetici i lepom osmehu.
-            <br />
-            <span className="text-ink">{DOCTOR_NAME}</span>
-          </p>
-        </div>
 
-        <div>
-          <h3 className="mb-3 font-medium text-ink">Navigacija</h3>
-          <ul className="space-y-2">
-            {NAV.map((n) => (
-              <li key={n.href}>
-                <Link href={n.href} className={link}>
-                  {n.label}
-                </Link>
-              </li>
+          <div className="flex-1 lg:border-l lg:border-[#d6a877]/50 lg:pl-9">
+            <p className="font-serif text-2xl italic">Zdrav i lep osmeh, individualno za vas.</p>
+            <nav aria-label="Navigacija u podnožju">
+              <ul className="mt-4 flex flex-wrap justify-center gap-x-6 gap-y-2 text-base lg:justify-start">
+                {NAV.map((n) => (
+                  <li key={n.href}>
+                    <Link href={n.href} className="transition hover:text-[#e2bd8f]">
+                      {n.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          </div>
+
+          <div className="flex shrink-0 gap-5 lg:border-l lg:border-[#d6a877]/50 lg:py-4 lg:pl-9">
+            {SOCIAL.map((s) => (
+              <a key={s.label} href={s.href} target="_blank" rel="noopener noreferrer" aria-label={s.label} className="transition hover:text-[#e2bd8f]">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className="h-8 w-8" aria-hidden="true">
+                  <path d={s.d} />
+                </svg>
+              </a>
             ))}
-          </ul>
+          </div>
         </div>
 
-        <div>
-          <h3 className="mb-3 font-medium text-ink">Kontakt</h3>
-          <ul className="space-y-2">
-            <li>
-              <a href={MAPS_PROFILE_URL} target="_blank" rel="noopener noreferrer" className={link}>
-                {ADDRESS_LINE}
-              </a>
-            </li>
-            <li>
-              <a href={`tel:${PHONE_TEL}`} className={link}>
-                {PHONE_DISPLAY}
-              </a>
-            </li>
-            <li>
-              <a href={`mailto:${EMAIL}`} className={link}>
-                {EMAIL}
-              </a>
-            </li>
-            <li className="flex gap-4 pt-1">
-              <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className={link}>
-                WhatsApp
-              </a>
-              <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer" className={link}>
-                Instagram
-              </a>
-            </li>
-          </ul>
-        </div>
-
-        <div>
-          <h3 className="mb-3 font-medium text-ink">Radno vreme</h3>
-          <ul className="space-y-2">
-            {WORKING_HOURS.map((h) => (
-              <li key={h.day} className="flex justify-between gap-3">
-                <span>{h.day}</span>
-                <span className="text-ink">{h.time}</span>
-              </li>
-            ))}
-          </ul>
-          <p className="mt-3 text-xs leading-relaxed">Termini van radnog vremena – po dogovoru.</p>
-        </div>
-      </div>
-
-      <div className="border-t border-copper/15 px-5 py-5">
-        <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-2 text-xs md:flex-row">
+        <div className="mt-8 flex flex-col items-center justify-between gap-2 border-t border-[#d6a877]/40 pt-5 text-cream/80 md:flex-row">
           <p>
             © {new Date().getFullYear()} {SITE_NAME}. Sva prava zadržana.
           </p>
           <p>
             Izrada sajta{" "}
-            <a
-              href="https://manikamwebsolutions.com/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="underline hover:text-copper"
-            >
+            <a href="https://manikamwebsolutions.com/" target="_blank" rel="noopener noreferrer" className="underline hover:text-[#e2bd8f]">
               Manikam Web Solutions
             </a>
           </p>

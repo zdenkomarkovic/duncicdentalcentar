@@ -7,13 +7,20 @@
   --color-copper-dark: #8f562b;
   --color-ink: #3a2a1f;
   --color-muted: #7a665a;
-  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --color-forest: #22382d;
+  --color-forest-dark: #16261e;
+  --font-sans: var(--font-manrope), system-ui, sans-serif;
   --font-serif: var(--font-cormorant), Georgia, serif;
+}
+
+/* Jedinica za hero i zaglavlje: prati širinu, a na niskim ekranima visinu, da sve stane */
+:root {
+  --u: min(1vw, 1.85svh);
 }
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 5rem;
+  scroll-padding-top: 6rem;
 }
 
 body {
