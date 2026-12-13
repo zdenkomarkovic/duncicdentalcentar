@@ -123,7 +123,7 @@ export function Protetika() {
       <div className="mx-auto w-full max-w-[100rem] px-5 lg:px-[min(3.9vw,3.75rem)]">
         <div className="text-center">
           <Eyebrow>Sopstvena zubotehnička laboratorija</Eyebrow>
-          <h2 className="mt-3 font-serif text-4xl font-semibold text-ink md:text-5xl">Protetika</h2>
+          <h1 className="mt-3 font-serif text-4xl font-semibold text-ink md:text-5xl">Protetika</h1>
           <p className="mx-auto mt-4 max-w-2xl leading-relaxed text-ink/90">
             Krunice, mostovi, proteze i viniri – precizno izrađeni da izgledaju prirodno i traju. Sve
             nadoknade izrađujemo u sopstvenoj zubotehničkoj laboratoriji, uz 25 godina iskustva, pa

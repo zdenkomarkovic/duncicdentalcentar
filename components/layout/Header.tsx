@@ -12,8 +12,8 @@ const LINKS = [
   { href: "/#o-nama", label: "O nama" },
   { href: "/#usluge", label: "Usluge" },
   { href: "/#rezultati", label: "Rezultati" },
-  { href: "/#protetika", label: "Laboratorija" },
-  { href: "/#utisci", label: "Recenzije" },
+  { href: "/protetika", label: "Laboratorija" },
+  { href: "/keramicki-viniri", label: "Keramički viniri" },
   { href: "/#kontakt", label: "Kontakt" },
 ];
 

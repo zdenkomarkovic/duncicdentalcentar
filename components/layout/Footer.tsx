@@ -7,7 +7,8 @@ const NAV = [
   { href: "/#o-nama", label: "O nama" },
   { href: "/#usluge", label: "Usluge" },
   { href: "/#rezultati", label: "Rezultati" },
-  { href: "/#protetika", label: "Protetika" },
+  { href: "/protetika", label: "Protetika" },
+  { href: "/keramicki-viniri", label: "Keramički viniri" },
   { href: "/#kontakt", label: "Kontakt" },
 ];
 

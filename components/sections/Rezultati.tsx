@@ -3,7 +3,7 @@ import { PrePosle } from "@/components/sections/PrePosle";
 
 export function Rezultati() {
   return (
-    <div id="rezultati" className="text-center">
+    <section id="rezultati" className="mx-auto w-full max-w-[100rem] px-5 lg:px-[min(3.9vw,3.75rem)] py-16 text-center">
       <p className="flex items-center justify-center gap-4 text-xs font-bold uppercase tracking-[0.25em] text-copper">
         <span className="h-px w-14 bg-copper/50" aria-hidden="true" />
         Rezultati našeg rada
@@ -26,6 +26,6 @@ export function Rezultati() {
       >
         Pogledajte više rezultata <span aria-hidden="true">→</span>
       </a>
-    </div>
+    </section>
   );
 }

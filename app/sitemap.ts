@@ -10,6 +10,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "yearly",
       priority: 1,
     },
+    {
+      url: `${SITE_URL}/keramicki-viniri`,
+      lastModified: new Date(),
+      changeFrequency: "yearly",
+      priority: 0.8,
+    },
+    {
+      url: `${SITE_URL}/protetika`,
+      lastModified: new Date(),
+      changeFrequency: "yearly",
+      priority: 0.8,
+    },
     // Primer za dinamicke stranice (blog, proizvodi):
     // ...posts.map((post) => ({
     //   url: `${SITE_URL}/blog/${post.slug}`,

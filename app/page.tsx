@@ -15,9 +15,9 @@ import { Hero } from "@/components/sections/Hero";
 import { Reveal } from "@/components/ui/Reveal";
 import { ONama } from "@/components/sections/ONama";
 import { Usluge } from "@/components/sections/Usluge";
-import { Viniri } from "@/components/sections/Viniri";
-import { Protetika } from "@/components/sections/Protetika";
+import { Poziv } from "@/components/sections/Poziv";
 import { Recenzije } from "@/components/sections/Recenzije";
+import { Rezultati } from "@/components/sections/Rezultati";
 import { Kontakt } from "@/components/sections/Kontakt";
 
 export default function HomePage() {
@@ -76,11 +76,11 @@ export default function HomePage() {
       </Reveal>
 
       <Reveal cut="uspravno">
-        <Viniri />
+        <Rezultati />
       </Reveal>
 
       <Reveal cut="vodoravno">
-        <Protetika />
+        <Poziv />
       </Reveal>
 
       <Reveal cut="uspravno">

@@ -1,6 +1,5 @@
 import Image from "next/image";
 import { PHONE_TEL } from "@/lib/constants";
-import { Rezultati } from "@/components/sections/Rezultati";
 import { Postupak } from "@/components/sections/Postupak";
 
 const CONDITIONS = [
@@ -67,7 +66,7 @@ export function Viniri() {
         <div className="relative py-12 lg:py-16">
           <div className="lg:w-1/2">
             <p className="text-xs font-bold uppercase tracking-[0.25em] text-copper">Estetska stomatologija</p>
-            <h2 className="mt-4 font-serif text-5xl font-semibold text-forest md:text-6xl">Keramički viniri</h2>
+            <h1 className="mt-4 font-serif text-5xl font-semibold text-forest md:text-6xl">Keramički viniri</h1>
             <p className="mt-3 font-serif text-2xl italic text-copper md:text-3xl">
               Prirodna lepota osmeha, pažljivo planirana.
             </p>
@@ -132,8 +131,22 @@ export function Viniri() {
         </div>
       </section>
 
+      {/* Postupak */}
+      <section className="py-16">
+        <div className={wrap}>
+          <h2 className={`text-center ${h2}`}>Kako izgleda postupak izrade keramičkih vinira?</h2>
+          <div className="mt-10">
+            <Postupak />
+          </div>
+          <p className="mt-10 text-center font-serif text-2xl italic text-copper-dark">
+            Verujemo da se kvalitetan rezultat gradi kroz dobru komunikaciju, preciznost i posvećenost
+            svakom detalju.
+          </p>
+        </div>
+      </section>
+
       {/* Planiranje, mock-up, minimalno invazivno */}
-      <section className={`space-y-16 py-16 ${wrap}`}>
+      <section className={`space-y-16 pb-16 ${wrap}`}>
         <div className="grid items-center gap-10 md:grid-cols-2">
           <div>
             <h2 className={h2}>Individualno planiranje osmeha</h2>
@@ -197,20 +210,6 @@ export function Viniri() {
         </div>
       </section>
 
-      {/* Postupak */}
-      <section className="bg-sand/50 py-16">
-        <div className={wrap}>
-          <h2 className={`text-center ${h2}`}>Kako izgleda postupak izrade keramičkih vinira?</h2>
-          <div className="mt-10">
-            <Postupak />
-          </div>
-          <p className="mt-10 text-center font-serif text-2xl italic text-copper-dark">
-            Verujemo da se kvalitetan rezultat gradi kroz dobru komunikaciju, preciznost i posvećenost
-            svakom detalju.
-          </p>
-        </div>
-      </section>
-
       {/* Prednosti i održavanje – slike i tekstovi u jednom redu */}
       <section className={`grid gap-6 py-16 md:grid-cols-2 xl:grid-cols-[1fr_1.15fr_1fr_1.15fr] ${wrap}`}>
         <Photo src="/viniri/viniri-5.jpeg" alt="Ključ nijansi keramike" aspect="aspect-[3/2] md:aspect-auto md:min-h-80" />
@@ -250,11 +249,11 @@ export function Viniri() {
         </div>
       </section>
 
-      {/* Pitanja i rezultati – jedno pored drugog */}
+      {/* Pitanja i poziv – jedno pored drugog */}
       <section className="bg-sand/50 py-16">
-        <div className={`grid gap-12 lg:grid-cols-2 ${wrap}`}>
+        <div className={`grid gap-10 lg:grid-cols-[1.4fr_1fr] ${wrap}`}>
           <div>
-            <h2 className={`text-center ${h2}`}>Često postavljana pitanja</h2>
+            <h2 className={h2}>Često postavljana pitanja</h2>
             <div className="mt-8 space-y-3">
               {FAQ.map(([q, a]) => (
                 <details key={q} className="rounded-2xl border border-copper/20 bg-cream px-5 py-4">
@@ -267,23 +266,19 @@ export function Viniri() {
               ))}
             </div>
           </div>
-          <Rezultati />
-        </div>
-      </section>
 
-      {/* Poziv */}
-      <section className={`py-16 ${wrap}`}>
-        <div className="flex flex-col items-center gap-6 rounded-3xl bg-forest p-8 text-center text-cream md:p-10 lg:flex-row lg:text-left">
-          <div className="flex-1">
-            <h2 className="font-serif text-3xl font-semibold md:text-4xl">Vaš osmeh počinje dobrim planom.</h2>
-            <p className="mt-3 max-w-2xl leading-relaxed text-cream/90">
+          {/* Poziv */}
+          <div className="flex flex-col items-center justify-center gap-6 rounded-3xl bg-forest p-8 text-center text-cream md:p-12">
+            <h2 className="font-serif text-3xl font-semibold leading-tight md:text-4xl">Vaš osmeh počinje dobrim planom.</h2>
+            <span className="h-px w-16 bg-[#d6a877]" aria-hidden="true" />
+            <p className="max-w-md leading-relaxed text-cream/90">
               Prvi korak ka osmehu kakav želite jeste razgovor i stručna procena. Zakažite konsultaciju u
               Dunčić Dental Centru i zajedno ćemo pronaći rešenje koje odgovara vašim željama i potrebama.
             </p>
+            <a href={`tel:${PHONE_TEL}`} className="rounded-full bg-cream px-8 py-3 font-semibold text-forest transition hover:bg-sand">
+              Zakažite konsultaciju
+            </a>
           </div>
-          <a href={`tel:${PHONE_TEL}`} className="shrink-0 rounded-full bg-cream px-8 py-3 font-semibold text-forest transition hover:bg-sand">
-            Zakažite konsultaciju
-          </a>
         </div>
       </section>
     </div>

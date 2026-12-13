@@ -8,11 +8,10 @@ import {
   PHONE_DISPLAY,
   PHONE_TEL,
   SITE_NAME,
-  WHATSAPP_URL,
   WORKING_HOURS,
 } from "@/lib/constants";
 
-const ICONS = {
+export const ICONS = {
   tooth:
     "M12 5.5C10.5 4 8.8 3 7.2 3 4.8 3 3.5 5 3.5 7.5c0 2.2 1 3.5 1.5 5.5.6 2.5.8 8 2.8 8 2.2 0 1.7-6 4.2-6s2 6 4.2 6c2 0 2.2-5.5 2.8-8 .5-2 1.5-3.3 1.5-5.5C20.5 5 19.2 3 16.8 3c-1.6 0-3.3 1-4.8 2.5z",
   calendar: "M4 6h16v15H4zM4 10h16M8 3v5M16 3v5M8 14h.01M12 14h.01M16 14h.01M8 17h.01M12 17h.01",
@@ -30,7 +29,7 @@ const PHOTOS = [
   { src: "/usluge/estetska-stomatologija.jpeg", alt: "Lep, zdrav osmeh" },
 ];
 
-function Icon({ d, className }: { d: string; className: string }) {
+export function Icon({ d, className }: { d: string; className: string }) {
   return (
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className={className} aria-hidden="true">
       <path d={d} />
@@ -42,27 +41,6 @@ export function Kontakt() {
   return (
     <div className="bg-cream">
       <div className="mx-auto w-full max-w-[100rem] px-5 lg:px-[min(3.9vw,3.75rem)]">
-        {/* CTA */}
-        <div className="flex flex-col items-center gap-6 rounded-3xl bg-gradient-to-r from-forest to-forest-dark px-7 py-8 text-center text-cream lg:flex-row lg:text-left">
-          <Icon d={ICONS.tooth} className="h-20 w-20 shrink-0 text-[#e2bd8f] lg:mx-4" />
-          <div className="flex-1 lg:border-l lg:border-[#d6a877]/50 lg:pl-8">
-            <h2 className="font-serif text-3xl font-semibold md:text-4xl">Vaš osmeh počinje dobrim planom.</h2>
-            <p className="mt-2 max-w-md leading-relaxed text-cream/90">
-              Zakažite konsultaciju i napravite prvi korak ka zdravom i lepom osmehu.
-            </p>
-          </div>
-          <div className="flex shrink-0 flex-col items-center gap-3">
-            <a href={`tel:${PHONE_TEL}`} className="inline-flex items-center gap-3 rounded-full bg-sand px-9 py-3 font-serif text-xl font-semibold text-ink transition hover:bg-cream">
-              <Icon d={ICONS.calendar} className="h-6 w-6" />
-              Zakažite pregled
-            </a>
-            <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-sm hover:text-[#e2bd8f]">
-              <Icon d={ICONS.whatsapp} className="h-6 w-6" />
-              Kontaktirajte nas putem WhatsApp-a
-            </a>
-          </div>
-        </div>
-
         {/* Lokacija */}
         <section id="kontakt" className="grid gap-8 py-10 lg:grid-cols-[36%_1fr]">
           <div className="lg:border-r lg:border-copper/30 lg:pr-8">

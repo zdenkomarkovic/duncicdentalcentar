@@ -8,7 +8,7 @@ const CASES = [
 
 export function PrePosle() {
   return (
-    <div className="grid gap-5">
+    <div className="grid gap-5 lg:grid-cols-2">
       {CASES.map((c) => (
         <div key={c.src} className="grid grid-cols-2 gap-0.5 overflow-hidden rounded-2xl shadow-md">
           {(["Pre", "Posle"] as const).map((label) => (

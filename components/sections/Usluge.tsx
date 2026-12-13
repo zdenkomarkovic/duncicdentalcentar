@@ -121,7 +121,7 @@ export function Usluge() {
             <p className="mt-3 leading-relaxed text-cream/90">
               Minimalno invazivno rešenje za skladan, prirodan i estetski ujednačen osmeh.
             </p>
-            <Link href="/#viniri" className="mt-6 inline-flex items-center gap-3 rounded-full bg-cream px-6 py-3 font-semibold text-forest transition hover:bg-sand">
+            <Link href="/keramicki-viniri" className="mt-6 inline-flex items-center gap-3 rounded-full bg-cream px-6 py-3 font-semibold text-forest transition hover:bg-sand">
               Saznajte više o vinirima <span aria-hidden="true">→</span>
             </Link>
           </div>
